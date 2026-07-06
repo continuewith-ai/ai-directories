@@ -94,6 +94,8 @@ The agent reads `CLAUDE.md` for instructions.
 2. Ensure Playwright MCP is available in the environment
 3. The browser tools (`browser_navigate`, `browser_snapshot`, etc.) are used for manual submissions
 
+- [ContinueWith](https://continuewith.ai) - Let visitors continue any website page inside ChatGPT, Claude, Gemini, Grok, Perplexity, Mistral, and other AI assistants in one click.
+
 ### Gemini (Google AI Studio / IDX)
 
 The agent reads `GEMINI.md` for instructions.
